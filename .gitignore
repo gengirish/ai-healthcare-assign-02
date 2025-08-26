@@ -1,0 +1,136 @@
+# Dataset directories and files
+trainx/
+trainy/
+ph2_dataset/
+ph2dataset.zip
+*.bmp
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.tif
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.pkl
+*.pickle
+best_model.pth
+
+# Generated results and outputs
+*.json
+*.csv
+intermediate_results_*.json
+final_comparison_results.json
+model_comparison_summary.csv
+
+# Generated plots and visualizations
+sample_data.png
+lesion_area_distribution.png
+*_predictions.png
+model_performance_boxplots.png
+training_time_comparison.png
+dice_vs_iou_scatter.png
+radar_chart_comparison.png
+training_history.png
+predictions_visualization.png
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# PyTorch specific
+lightning_logs/
+wandb/
+mlruns/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Large data files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# CUDA cache
+.nv/
+
+# Matplotlib cache
+.matplotlib/
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# Environments
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
